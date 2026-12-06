@@ -13,4 +13,4 @@ Systems & InfoSec Engineer (14+ years, M.S. in Information Security) building ul
 #### Elsewhere
 
 - Engineering & InfoSec notes (RU): [Hardened Stack on Telegram](https://t.me/hardened_stack) · [Habr](https://habr.com/ru/users/AlexBart/) · [ITProStore](https://itprostore.ru/user/40)
-- Global: [LinkedIn](https://www.linkedin.com/in/alexander-kolodchenko-a3431961/) · [Medium](https://medium.com/@a1exbart)
+- Global: [LinkedIn](https://www.linkedin.com/in/a1exbart/) · [Medium](https://medium.com/@a1exbart)
