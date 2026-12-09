@@ -1,16 +1,18 @@
 ### Alex Kolodchenko (`@a1exbart`)
 
-Systems & InfoSec Engineer (14+ years, M.S. in Information Security) building ultra-lean, zero-trust infrastructure tools and practical air-gap utilities in **Go** and **.NET 10**.
+Systems & Information Security Engineer (14+ years, M.S. in Information Security) building small, predictable infrastructure tools, AI-agent bridges, and air-gap utilities in **Go**, **Python**, and **.NET 10**.
 
-**Engineering principles:** single static binaries, measurable RAM footprints (<20 MiB), honest non-goals, and zero-key release supply chains (Keyless Sigstore Cosign, SPDX SBOM, SLSA Provenance).
+**Engineering approach:** static or self-contained binaries, measured RAM footprints, explicit non-goals, and keyless release supply chains (Sigstore Cosign, SPDX SBOM, SLSA Provenance).
 
 #### Open-Source Projects
 
-- **[offline-av-mirror](https://github.com/a1exbart/offline-av-mirror)** — Air-gapped antivirus base mirror (Dr.Web compatible) shipped as a trimmed single-file `.NET 10 + Avalonia` GUI/CLI utility with SHA-256 & Cosign/SLSA verification.
-- **[Amnis](https://github.com/AmnisProject/amnis)** — Policy-based `AmneziaWG 3.1+ Mode A` routing & DoH/Split-DNS micro-proxy daemon for Keenetic (Entware) and OpenWrt routers (`12–19 MB` RAM, MIT).
-- **Upcoming OSS (Dec 2026):** *Gantry* (zero-trust Docker Compose & systemd control plane with 3-scope HITL MCP) and *Belfry* (self-hosted on-call alerting in SQLite WAL).
+- **[offline-av-mirror](https://github.com/a1exbart/offline-av-mirror)** (`v2.0.0`, Apache-2.0) — Portable single-file `.NET 10 + Avalonia` GUI/CLI mirror for **Kaspersky** (`KESL` / `KES Windows`, 16-stream parallel + pause/resume) and **Dr.Web** antivirus updates in air-gapped networks.
+- **[agy-tg](https://github.com/FornaxProject/agy-tg)** (`v1.1.0`, AGPL-3.0) — Interactive Telegram bridge for Google Antigravity ACP with Bubblewrap multi-user isolation, 5h/7d quota shares, EN/RU i18n, and local Whisper voice STT ([Docs](https://fornaxproject.github.io/agy-tg/)).
+- **[Amnis](https://github.com/AmnisProject/amnis)** (AGPL-3.0) — Policy-based `AmneziaWG 3.1+ Mode A` routing and DoH/Split-DNS micro-proxy daemon for Keenetic (Entware) and OpenWrt routers (`12–19 MB` RAM, [Docs](https://amnisproject.github.io/amnis/)).
+- **Upcoming OSS:** *Gantry* (zero-trust Docker Compose & systemd control plane with 3-scope HITL MCP) and *Belfry* (self-hosted on-call alerting in SQLite WAL).
 
 #### Elsewhere
 
+- Site & articles: [a1go.dev](https://a1go.dev) (EN & [RU](https://a1go.dev/ru/))
 - Engineering & InfoSec notes (RU): [Hardened Stack on Telegram](https://t.me/hardened_stack) · [Habr](https://habr.com/ru/users/AlexBart/) · [ITProStore](https://itprostore.ru/user/40)
 - Global: [LinkedIn](https://www.linkedin.com/in/a1exbart/) · [Medium](https://medium.com/@a1exbart)
